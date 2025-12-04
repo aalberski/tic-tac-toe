@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="player-labels">
+        <h1 id="p1"></h1>
+        <h1 id="p2"></h1>
+    </div>
+    <div id="buttons">
+        <button id="start">Start Game</button>
+        <button id="reset">Reset</button>
+    </div>
+    <form id="start-form" method="post">
+        <fieldset>
+            <label for="player-one">
+                Player 1: <input id="player-one", name="player-one">
+            </label>
+            <label for="player-two">
+                Player 2: <input id="player-two", name="player-two">
+            </label>
+            <button type="submit" id="start-button">Start</button>
+        </fieldset>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
